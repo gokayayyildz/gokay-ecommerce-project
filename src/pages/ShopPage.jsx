@@ -49,13 +49,16 @@ const ShopPage = () => {
     //offset hesapla
     const offset = (page - 1) * limit;
     
-    const params = {
-      category: categoryId,
-      sort: sort,
-      filter: filter,
-      limit: limit,
-      offset: offset
-    };
+  const params = {
+  sort: sort,
+  filter: filter,
+  limit: limit,
+  offset: offset
+};
+
+if (categoryId) {
+  params.category = Number(categoryId);
+}
     
     console.log('📡 API Request Parameters:', params);
     
