@@ -49,7 +49,7 @@ const ShopPage = () => {
     //offset hesapla
     const offset = (page - 1) * limit;
     
-  const params = {
+ const params = {
   sort: sort,
   filter: filter,
   limit: limit,
